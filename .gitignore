@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Modelos y datos
+gesture_*.csv
+gesture_model.pkl
+hand_landmarker.task
